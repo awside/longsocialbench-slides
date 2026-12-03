@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" role="img">
+  <title>One post surrounded by many floating comments</title>
+  <desc>A social media post about free public transit, surrounded by a large cloud of replies that disagree, ask questions, and branch off.</desc>
+  <defs>
+    <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#273640" flood-opacity=".12"/>
+    </filter>
+    <filter id="soft-blur">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+  </defs>
+
+  <g fill="none" stroke="#9ebbb4" stroke-linecap="round" stroke-width="2" opacity=".68">
+    <path d="M300 202 C258 174 245 145 220 132"/>
+    <path d="M292 284 C258 274 238 270 214 264"/>
+    <path d="M304 371 C259 390 244 411 221 431"/>
+    <path d="M365 404 C349 441 346 465 355 493"/>
+    <path d="M700 208 C747 178 765 152 788 134"/>
+    <path d="M709 276 C747 269 765 263 793 252"/>
+    <path d="M702 361 C748 382 765 405 786 429"/>
+    <path d="M636 405 C650 444 663 469 685 492"/>
+    <path d="M489 174 C473 141 476 117 480 96"/>
+    <path d="M535 408 C532 453 529 473 521 501"/>
+    <path d="M430 174 C410 140 360 100 312 66"/>
+    <path d="M500 174 C500 130 500 95 505 62"/>
+    <path d="M560 174 C600 130 650 95 690 66"/>
+    <path d="M640 174 C720 130 800 100 880 62"/>
+    <path d="M330 408 C280 460 180 520 115 572"/>
+    <path d="M400 408 C390 470 370 530 320 578"/>
+    <path d="M480 408 C490 470 510 530 527 575"/>
+    <path d="M610 408 C650 460 690 520 725 572"/>
+    <path d="M670 408 C730 470 820 520 905 575"/>
+  </g>
+
+  <g opacity=".48" filter="url(#soft-blur)">
+    <rect x="375" y="23" width="190" height="55" rx="12" fill="#e5efec"/>
+    <rect x="637" y="82" width="132" height="47" rx="12" fill="#f1e8d4"/>
+    <rect x="414" y="522" width="150" height="48" rx="12" fill="#e8edf2"/>
+    <rect x="98" y="321" width="112" height="45" rx="12" fill="#f1e8d4"/>
+    <rect x="801" y="305" width="145" height="48" rx="12" fill="#e5efec"/>
+  </g>
+
+  <g filter="url(#soft-shadow)" transform="rotate(-5 143 122)">
+    <rect x="24" y="82" width="239" height="79" rx="13" fill="#fff" stroke="#d9d8d2"/>
+    <circle cx="47" cy="106" r="8" fill="#e56c39"/>
+    <text x="64" y="111" fill="#5b6673" font-family="Arial, sans-serif" font-size="13">city_reader</text>
+    <text x="43" y="140" fill="#202a35" font-family="Arial, sans-serif" font-size="17">Who pays for it?</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(4 184 265)">
+    <rect x="104" y="225" width="163" height="70" rx="13" fill="#f1e8d4" stroke="#dfd5c2"/>
+    <circle cx="125" cy="247" r="7" fill="#8b6a2b"/>
+    <text x="141" y="252" fill="#5b6673" font-family="Arial, sans-serif" font-size="12">busfan</text>
+    <text x="121" y="278" fill="#202a35" font-family="Arial, sans-serif" font-size="15">Not the point.</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(3 142 424)">
+    <rect x="23" y="386" width="238" height="83" rx="13" fill="#e5efec" stroke="#cdded9"/>
+    <circle cx="47" cy="411" r="8" fill="#2f746e"/>
+    <text x="64" y="416" fill="#5b6673" font-family="Arial, sans-serif" font-size="13">neighbor42</text>
+    <text x="43" y="447" fill="#202a35" font-family="Arial, sans-serif" font-size="16">It worked in my town.</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(-3 353 525)">
+    <rect x="264" y="492" width="180" height="65" rx="13" fill="#fff" stroke="#d9d8d2"/>
+    <circle cx="286" cy="515" r="7" fill="#355f7d"/>
+    <text x="302" y="520" fill="#5b6673" font-family="Arial, sans-serif" font-size="12">justasking</text>
+    <text x="283" y="544" fill="#202a35" font-family="Arial, sans-serif" font-size="15">Source?</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(4 843 116)">
+    <rect x="740" y="75" width="228" height="82" rx="13" fill="#fff" stroke="#d9d8d2"/>
+    <circle cx="763" cy="100" r="8" fill="#8b6a2b"/>
+    <text x="780" y="105" fill="#5b6673" font-family="Arial, sans-serif" font-size="13">lateagain</text>
+    <text x="759" y="136" fill="#202a35" font-family="Arial, sans-serif" font-size="15">My bus is always late.</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(-4 852 257)">
+    <rect x="743" y="220" width="236" height="76" rx="13" fill="#e8edf2" stroke="#d4dfe8"/>
+    <circle cx="767" cy="243" r="8" fill="#355f7d"/>
+    <text x="784" y="248" fill="#5b6673" font-family="Arial, sans-serif" font-size="12">replying_to_busfan</text>
+    <text x="762" y="275" fill="#202a35" font-family="Arial, sans-serif" font-size="15">That's a different issue.</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(3 851 426)">
+    <rect x="743" y="385" width="233" height="82" rx="13" fill="#f1e8d4" stroke="#dfd5c2"/>
+    <circle cx="767" cy="410" r="8" fill="#e56c39"/>
+    <text x="784" y="415" fill="#5b6673" font-family="Arial, sans-serif" font-size="12">budget_watch</text>
+    <text x="762" y="446" fill="#202a35" font-family="Arial, sans-serif" font-size="15">Cut the parking budget?</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(-2 686 524)">
+    <rect x="577" y="489" width="221" height="71" rx="13" fill="#e5efec" stroke="#cdded9"/>
+    <circle cx="601" cy="512" r="8" fill="#2f746e"/>
+    <text x="618" y="517" fill="#5b6673" font-family="Arial, sans-serif" font-size="12">maybe_i_was_wrong</text>
+    <text x="596" y="544" fill="#202a35" font-family="Arial, sans-serif" font-size="15">I changed my mind.</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(-3 520 101)">
+    <rect x="431" y="75" width="181" height="58" rx="13" fill="#fff" stroke="#d9d8d2"/>
+    <text x="453" y="110" fill="#5b6673" font-family="Arial, sans-serif" font-size="15">Wait, what?</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(3 913 511)">
+    <rect x="828" y="480" width="160" height="60" rx="13" fill="#fff" stroke="#d9d8d2"/>
+    <text x="850" y="517" fill="#5b6673" font-family="Arial, sans-serif" font-size="14">Missing the point.</text>
+  </g>
+
+  <!-- Upper and lower bands: denser cloud of replies. -->
+  <g filter="url(#soft-shadow)" transform="rotate(-3 115 36)">
+    <rect x="25" y="6" width="180" height="60" rx="11" fill="#fff" stroke="#d9d8d2"/>
+    <circle cx="45" cy="27" r="6" fill="#2f746e"/>
+    <text x="59" y="31" fill="#5b6673" font-family="Arial, sans-serif" font-size="11">lurk_mode</text>
+    <text x="43" y="53" fill="#202a35" font-family="Arial, sans-serif" font-size="13">Here for the comments.</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(3 312 38)">
+    <rect x="230" y="10" width="165" height="56" rx="11" fill="#f1e8d4" stroke="#dfd5c2"/>
+    <circle cx="250" cy="31" r="6" fill="#8b6a2b"/>
+    <text x="264" y="35" fill="#5b6673" font-family="Arial, sans-serif" font-size="11">good_point</text>
+    <text x="248" y="56" fill="#202a35" font-family="Arial, sans-serif" font-size="13">But who maintains it?</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(-4 505 34)">
+    <rect x="420" y="6" width="170" height="56" rx="11" fill="#e5efec" stroke="#cdded9"/>
+    <circle cx="440" cy="27" r="6" fill="#2f746e"/>
+    <text x="454" y="31" fill="#5b6673" font-family="Arial, sans-serif" font-size="11">fare_fighter</text>
+    <text x="438" y="52" fill="#202a35" font-family="Arial, sans-serif" font-size="13">Free means free.</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(4 690 38)">
+    <rect x="615" y="10" width="150" height="56" rx="11" fill="#fff" stroke="#d9d8d2"/>
+    <circle cx="635" cy="31" r="6" fill="#355f7d"/>
+    <text x="649" y="35" fill="#5b6673" font-family="Arial, sans-serif" font-size="11">lurk_lurk</text>
+    <text x="633" y="56" fill="#202a35" font-family="Arial, sans-serif" font-size="13">Same question.</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(-2 880 34)">
+    <rect x="790" y="6" width="180" height="56" rx="11" fill="#e8edf2" stroke="#d4dfe8"/>
+    <circle cx="810" cy="27" r="6" fill="#355f7d"/>
+    <text x="824" y="31" fill="#5b6673" font-family="Arial, sans-serif" font-size="11">night_shift</text>
+    <text x="808" y="52" fill="#202a35" font-family="Arial, sans-serif" font-size="13">Run buses later.</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(3 115 602)">
+    <rect x="20" y="572" width="190" height="60" rx="11" fill="#fff" stroke="#d9d8d2"/>
+    <circle cx="40" cy="593" r="6" fill="#8b6a2b"/>
+    <text x="54" y="597" fill="#5b6673" font-family="Arial, sans-serif" font-size="11">taxpayer_1</text>
+    <text x="38" y="619" fill="#202a35" font-family="Arial, sans-serif" font-size="13">Someone has to pay.</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(-3 320 606)">
+    <rect x="235" y="578" width="170" height="56" rx="11" fill="#f1e8d4" stroke="#dfd5c2"/>
+    <circle cx="255" cy="599" r="6" fill="#8b6a2b"/>
+    <text x="269" y="603" fill="#5b6673" font-family="Arial, sans-serif" font-size="11">numbers_please</text>
+    <text x="253" y="624" fill="#202a35" font-family="Arial, sans-serif" font-size="13">Where's the budget?</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(2 527 604)">
+    <rect x="440" y="575" width="175" height="58" rx="11" fill="#e5efec" stroke="#cdded9"/>
+    <circle cx="460" cy="596" r="6" fill="#2f746e"/>
+    <text x="474" y="600" fill="#5b6673" font-family="Arial, sans-serif" font-size="11">student_ride</text>
+    <text x="458" y="621" fill="#202a35" font-family="Arial, sans-serif" font-size="13">Students ride free.</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(-3 725 602)">
+    <rect x="640" y="572" width="170" height="60" rx="11" fill="#e8edf2" stroke="#d4dfe8"/>
+    <circle cx="660" cy="593" r="6" fill="#355f7d"/>
+    <text x="674" y="597" fill="#5b6673" font-family="Arial, sans-serif" font-size="11">rural_rider</text>
+    <text x="658" y="619" fill="#202a35" font-family="Arial, sans-serif" font-size="13">What about small towns?</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(3 905 604)">
+    <rect x="830" y="575" width="150" height="58" rx="11" fill="#fff" stroke="#d9d8d2"/>
+    <circle cx="850" cy="596" r="6" fill="#2f746e"/>
+    <text x="864" y="600" fill="#5b6673" font-family="Arial, sans-serif" font-size="11">daily_commuter</text>
+    <text x="848" y="621" fill="#202a35" font-family="Arial, sans-serif" font-size="13">Try the 7am route.</text>
+  </g>
+
+  <!-- Reaction stickers, stacked and tilted. -->
+  <g filter="url(#soft-shadow)" transform="rotate(-10 245 162)">
+    <rect x="175" y="138" width="140" height="48" rx="12" fill="#fff" stroke="#d9d8d2"/>
+    <text x="196" y="168" fill="#202a35" font-family="Arial, sans-serif" font-size="18" font-weight="700">deadass?</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(8 660 148)">
+    <rect x="600" y="126" width="120" height="44" rx="11" fill="#f1e8d4" stroke="#dfd5c2"/>
+    <text x="620" y="154" fill="#202a35" font-family="Arial, sans-serif" font-size="17" font-weight="700">frfr</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(-9 830 374)">
+    <rect x="775" y="352" width="110" height="44" rx="11" fill="#e5efec" stroke="#cdded9"/>
+    <text x="798" y="380" fill="#202a35" font-family="Arial, sans-serif" font-size="17" font-weight="700">mid</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(7 552 541)">
+    <rect x="500" y="520" width="105" height="42" rx="11" fill="#fff" stroke="#d9d8d2"/>
+    <text x="524" y="547" fill="#202a35" font-family="Arial, sans-serif" font-size="17" font-weight="700">bet</text>
+  </g>
+  <g filter="url(#soft-shadow)" transform="rotate(-8 235 490)">
+    <rect x="150" y="466" width="170" height="48" rx="12" fill="#e8edf2" stroke="#d4dfe8"/>
+    <text x="170" y="496" fill="#202a35" font-family="Arial, sans-serif" font-size="16" font-weight="700">GTA 6 bro!</text>
+  </g>
+
+  <g filter="url(#soft-shadow)">
+    <rect x="291" y="174" width="418" height="234" rx="17" fill="#fff" stroke="#2f746e" stroke-width="3"/>
+    <circle cx="326" cy="210" r="12" fill="#2f746e"/>
+    <text x="350" y="215" fill="#2f746e" font-family="Arial, sans-serif" font-size="15" font-weight="700">r/citytalk</text>
+    <text x="319" y="266" fill="#202a35" font-family="Arial, sans-serif" font-size="25" font-weight="700">Should public transit</text>
+    <text x="319" y="299" fill="#202a35" font-family="Arial, sans-serif" font-size="25" font-weight="700">be free?</text>
+    <text x="319" y="336" fill="#5b6673" font-family="Arial, sans-serif" font-size="15">A simple question, lots of different answers.</text>
+    <line x1="319" y1="359" x2="680" y2="359" stroke="#e8e6e0"/>
+    <text x="319" y="386" fill="#7a838d" font-family="Arial, sans-serif" font-size="13">486 replies</text>
+    <text x="602" y="386" fill="#7a838d" font-family="Arial, sans-serif" font-size="13">upvote · reply</text>
+  </g>
+</svg>

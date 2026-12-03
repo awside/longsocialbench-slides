@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" role="img">
+  <title>A reply tree with one connected branch highlighted</title>
+  <desc>A muted conversation tree; a single chain from the original post down three replies is drawn in teal, while the other branches stay gray.</desc>
+
+  <g fill="none" stroke="#cfccc4" stroke-width="1.6" stroke-linecap="round">
+    <path d="M180 33C180 58 105 62 105 86"/>
+    <path d="M180 33C180 58 262 62 262 88"/>
+    <path d="M105 95C105 118 66 122 66 148"/>
+    <path d="M262 97C262 120 300 124 300 150"/>
+    <path d="M300 159V210"/>
+    <path d="M180 96C180 120 222 126 222 148"/>
+    <path d="M222 157C222 180 260 186 260 210"/>
+    <path d="M140 160C140 182 176 186 176 210"/>
+  </g>
+
+  <g fill="none" stroke="#2f746e" stroke-width="2.6" stroke-linecap="round">
+    <path d="M180 33C180 56 180 64 180 84"/>
+    <path d="M180 96C180 118 140 124 140 146"/>
+    <path d="M140 160C140 182 108 188 108 210"/>
+  </g>
+
+  <g stroke-width="1.5">
+    <circle cx="105" cy="90" r="4.6" fill="#f7f6f2" stroke="#c3c0b7"/>
+    <circle cx="262" cy="92" r="4.6" fill="#f7f6f2" stroke="#c3c0b7"/>
+    <circle cx="222" cy="152" r="4.6" fill="#f7f6f2" stroke="#c3c0b7"/>
+    <circle cx="66" cy="152" r="4.6" fill="#f7f6f2" stroke="#c3c0b7"/>
+    <circle cx="300" cy="154" r="4.6" fill="#f7f6f2" stroke="#c3c0b7"/>
+    <circle cx="300" cy="214" r="4.6" fill="#f7f6f2" stroke="#c3c0b7"/>
+    <circle cx="260" cy="214" r="4.6" fill="#f7f6f2" stroke="#c3c0b7"/>
+    <circle cx="176" cy="214" r="4.6" fill="#f7f6f2" stroke="#c3c0b7"/>
+  </g>
+
+  <g fill="#2f746e">
+    <circle cx="180" cy="26" r="7"/>
+    <circle cx="180" cy="90" r="5.8"/>
+    <circle cx="140" cy="153" r="5.8"/>
+    <circle cx="108" cy="217" r="6.4"/>
+  </g>
+</svg>

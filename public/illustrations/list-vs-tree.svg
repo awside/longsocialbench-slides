@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 560" role="img">
+  <title>The same conversation as a flat list and a branching reply tree</title>
+  <desc>Eight comments appear in reading order as a flat list, then as a tree where each reply hangs off the comment it answers; one branch runs five levels deep.</desc>
+  <defs>
+    <filter id="panel-shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="5" stdDeviation="9" flood-color="#273640" flood-opacity=".08"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#panel-shadow)">
+    <rect x="22" y="18" width="620" height="524" rx="20" fill="#fff" stroke="#d9d8d2"/>
+    <rect x="758" y="18" width="620" height="524" rx="20" fill="#fff" stroke="#d9d8d2"/>
+  </g>
+
+  <text x="66" y="73" fill="#2f746e" font-family="Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="1.5">FLAT LIST</text>
+  <line x1="66" y1="100" x2="598" y2="100" stroke="#e8e6e0" stroke-width="2"/>
+
+  <g font-family="Arial, sans-serif">
+    <g>
+      <circle cx="92" cy="158" r="14" fill="#e5efec"/>
+      <text x="92" y="163" fill="#2f746e" font-size="14" font-weight="700" text-anchor="middle">01</text>
+      <text x="124" y="163" fill="#202a35" font-size="17">This plan saves money.</text>
+      <line x1="66" y1="181" x2="598" y2="181" stroke="#e8e6e0"/>
+    </g>
+    <g>
+      <circle cx="92" cy="204" r="14" fill="#f3f2ee"/>
+      <text x="92" y="209" fill="#5b6673" font-size="14" font-weight="700" text-anchor="middle">02</text>
+      <text x="124" y="209" fill="#202a35" font-size="17">Only for small firms.</text>
+      <line x1="66" y1="227" x2="598" y2="227" stroke="#e8e6e0"/>
+    </g>
+    <g>
+      <circle cx="92" cy="250" r="14" fill="#f3f2ee"/>
+      <text x="92" y="255" fill="#5b6673" font-size="14" font-weight="700" text-anchor="middle">03</text>
+      <text x="124" y="255" fill="#202a35" font-size="17">Who pays for it?</text>
+      <line x1="66" y1="273" x2="598" y2="273" stroke="#e8e6e0"/>
+    </g>
+    <g>
+      <circle cx="92" cy="296" r="14" fill="#f3f2ee"/>
+      <text x="92" y="301" fill="#5b6673" font-size="14" font-weight="700" text-anchor="middle">04</text>
+      <text x="124" y="301" fill="#202a35" font-size="17">Not true for mine.</text>
+      <line x1="66" y1="319" x2="598" y2="319" stroke="#e8e6e0"/>
+    </g>
+    <g>
+      <circle cx="92" cy="342" r="14" fill="#f3f2ee"/>
+      <text x="92" y="347" fill="#5b6673" font-size="14" font-weight="700" text-anchor="middle">05</text>
+      <text x="124" y="347" fill="#202a35" font-size="17">My city tried this.</text>
+      <line x1="66" y1="365" x2="598" y2="365" stroke="#e8e6e0"/>
+    </g>
+    <g>
+      <circle cx="92" cy="388" r="14" fill="#f3f2ee"/>
+      <text x="92" y="393" fill="#5b6673" font-size="14" font-weight="700" text-anchor="middle">06</text>
+      <text x="124" y="393" fill="#202a35" font-size="17">What about jobs?</text>
+      <line x1="66" y1="411" x2="598" y2="411" stroke="#e8e6e0"/>
+    </g>
+    <g>
+      <circle cx="92" cy="434" r="14" fill="#f3f2ee"/>
+      <text x="92" y="439" fill="#5b6673" font-size="14" font-weight="700" text-anchor="middle">07</text>
+      <text x="124" y="439" fill="#202a35" font-size="17">Ridership went up.</text>
+      <line x1="66" y1="457" x2="598" y2="457" stroke="#e8e6e0"/>
+    </g>
+    <g>
+      <circle cx="92" cy="480" r="14" fill="#f3f2ee"/>
+      <text x="92" y="485" fill="#5b6673" font-size="14" font-weight="700" text-anchor="middle">08</text>
+      <text x="124" y="485" fill="#202a35" font-size="17">Not in the suburbs.</text>
+    </g>
+  </g>
+
+  <circle cx="700" cy="280" r="27" fill="#e5efec"/>
+  <path d="M688 280h22m-8-8 8 8-8 8" fill="none" stroke="#2f746e" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+
+  <text x="802" y="73" fill="#2f746e" font-family="Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="1.5">REPLY TREE</text>
+  <line x1="802" y1="100" x2="1334" y2="100" stroke="#e8e6e0" stroke-width="2"/>
+
+  <g fill="none" stroke-linecap="round" stroke-width="4">
+    <path d="M1080 188C1080 205 940 205 940 222" stroke="#2f746e"/>
+    <path d="M1080 188C1080 205 1240 205 1240 222" stroke="#b8c5c2"/>
+    <path d="M940 266C940 283 880 283 880 300" stroke="#2f746e"/>
+    <path d="M940 266C940 283 1050 283 1050 300" stroke="#b8c5c2"/>
+    <path d="M1240 266V300" stroke="#b8c5c2"/>
+    <path d="M880 344V378" stroke="#2f746e"/>
+    <path d="M880 422V456" stroke="#2f746e"/>
+  </g>
+
+  <g font-family="Arial, sans-serif">
+    <g>
+      <rect x="997.5" y="144" width="165" height="44" rx="11" fill="#e5efec" stroke="#b9d1ca" stroke-width="2"/>
+      <text x="1009.5" y="160" fill="#2f746e" font-size="10.5" font-weight="700" letter-spacing=".6">COMMENT 01</text>
+      <text x="1009.5" y="177" fill="#202a35" font-size="13">This plan saves money.</text>
+    </g>
+    <g>
+      <rect x="857.5" y="222" width="165" height="44" rx="11" fill="#e5efec" stroke="#b9d1ca" stroke-width="2"/>
+      <text x="869.5" y="238" fill="#2f746e" font-size="10.5" font-weight="700" letter-spacing=".6">REPLY 02 TO 01</text>
+      <text x="869.5" y="255" fill="#202a35" font-size="13">Only for small firms.</text>
+    </g>
+    <g>
+      <rect x="1157.5" y="222" width="165" height="44" rx="11" fill="#f3f2ee" stroke="#d9d8d2" stroke-width="2"/>
+      <text x="1169.5" y="238" fill="#5b6673" font-size="10.5" font-weight="700" letter-spacing=".6">REPLY 03 TO 01</text>
+      <text x="1169.5" y="255" fill="#202a35" font-size="13">Who pays for it?</text>
+    </g>
+    <g>
+      <rect x="797.5" y="300" width="165" height="44" rx="11" fill="#e5efec" stroke="#b9d1ca" stroke-width="2"/>
+      <text x="809.5" y="316" fill="#2f746e" font-size="10.5" font-weight="700" letter-spacing=".6">REPLY 04 TO 02</text>
+      <text x="809.5" y="333" fill="#202a35" font-size="13">Not true for mine.</text>
+    </g>
+    <g>
+      <rect x="967.5" y="300" width="165" height="44" rx="11" fill="#f3f2ee" stroke="#d9d8d2" stroke-width="2"/>
+      <text x="979.5" y="316" fill="#5b6673" font-size="10.5" font-weight="700" letter-spacing=".6">REPLY 05 TO 02</text>
+      <text x="979.5" y="333" fill="#202a35" font-size="13">My city tried this.</text>
+    </g>
+    <g>
+      <rect x="1157.5" y="300" width="165" height="44" rx="11" fill="#f3f2ee" stroke="#d9d8d2" stroke-width="2"/>
+      <text x="1169.5" y="316" fill="#5b6673" font-size="10.5" font-weight="700" letter-spacing=".6">REPLY 06 TO 03</text>
+      <text x="1169.5" y="333" fill="#202a35" font-size="13">What about jobs?</text>
+    </g>
+    <g>
+      <rect x="797.5" y="378" width="165" height="44" rx="11" fill="#e5efec" stroke="#b9d1ca" stroke-width="2"/>
+      <text x="809.5" y="394" fill="#2f746e" font-size="10.5" font-weight="700" letter-spacing=".6">REPLY 07 TO 04</text>
+      <text x="809.5" y="411" fill="#202a35" font-size="13">Ridership went up.</text>
+    </g>
+    <g>
+      <rect x="797.5" y="456" width="165" height="44" rx="11" fill="#e5efec" stroke="#b9d1ca" stroke-width="2"/>
+      <text x="809.5" y="472" fill="#2f746e" font-size="10.5" font-weight="700" letter-spacing=".6">REPLY 08 TO 07</text>
+      <text x="809.5" y="489" fill="#202a35" font-size="13">Not in the suburbs.</text>
+    </g>
+  </g>
+</svg>
