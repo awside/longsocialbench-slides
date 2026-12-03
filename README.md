@@ -14,6 +14,10 @@ npm run build    # static site in dist/
 For a PDF, add the exporter first:
 `npm i -D playwright-chromium && npx slidev export`.
 
+A snapshot of the deck is committed as `longsocialbench-slides.pdf` (13 pages).
+The answers on the final slide are click-to-reveal, so the PDF shows the
+questions only; they are also written out in that slide's speaker notes.
+
 ## Layout
 
 ```
